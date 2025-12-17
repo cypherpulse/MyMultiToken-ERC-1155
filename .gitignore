@@ -1,0 +1,639 @@
+# Foundry
+cache/
+out/
+broadcast/
+lc/
+test-failures/
+gas-snapshots/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+.env.development
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Scripts (local development scripts, not meant for sharing)
+*.ps1
+*.sh
+*.bat
+*.cmd
+scripts/
+local-scripts/
+
+# Node.js (if used for any tooling)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+
+# Logs
+logs/
+*.log
+logs.txt
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# next.js build output
+.next
+
+# nuxt.js build output
+.nuxt
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# Temporary folders
+tmp/
+temp/
+.tmp/
+
+# Build artifacts
+build/
+dist/
+artifacts/
+
+# Foundry specific
+foundry.lock
+forge-cache/
+forge-artifacts/
+
+# Local development
+local/
+*.local
+
+# Private keys and sensitive data
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+private/
+secrets/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+
+# Lock files (usually keep these, but sometimes exclude)
+# package-lock.json
+# yarn.lock
+
+# Foundry broadcast logs (except for specific chains if needed)
+broadcast/*/31337/  # Keep local deployments
+broadcast/*/1337/   # Keep local deployments
+# Uncomment below to keep all broadcasts for record-keeping
+# !broadcast/
+
+# Gas snapshots (regenerated on test)
+.gas-snapshot
+
+# Foundry cache
+forge-cache/
+
+# Documentation builds
+docs/build/
+docs/.vuepress/dist/
+
+# Test coverage
+coverage.json
+
+# Foundry test artifacts
+test-artifacts/
+
+# Local contract artifacts
+local-contracts/
+
+# Deployment scripts output
+deployments/localhost/
+deployments/hardhat/
+
+# Hardhat (if used alongside Foundry)
+hardhat.config.js
+hardhat.config.ts
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional stylelint cache
+.stylelintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.test
+.env.production
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# next.js build output
+.next
+
+# nuxt.js build output
+.nuxt
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# Temporary folders
+tmp/
+temp/
+
+# Build artifacts
+build/
+dist/
+
+# Foundry specific additional ignores
+foundry.toml.backup
+*.foundry
+
+# Local anvil chains
+broadcast/anvil/
+broadcast/localhost/
+
+# Test results
+test-results/
+junit.xml
+
+# Performance profiling
+perf.data
+perf.data.old
+
+# Debug files
+debug.log
+debug.txt
+
+# Wallet files (extremely sensitive!)
+*.json
+keystore/
+wallets/
+
+# API keys and secrets
+config/secrets.json
+secrets.json
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Certificate files
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# SSH keys
+id_rsa
+id_rsa.pub
+known_hosts
+
+# AWS credentials
+.aws/
+credentials
+config
+
+# Google Cloud
+.gcp/
+*.pem
+
+# Azure
+.azure/
+
+# Docker
+.dockerignore
+
+# Kubernetes
+kubeconfig
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfvars
+
+# Ansible
+ansible.cfg
+inventory/
+
+# CI/CD
+.github/workflows/secrets/
+.circleci/config.yml.backup
+
+# Backup files
+*.orig
+*.rej
+*~
+
+# Swap files
+*.swp
+*.swo
+
+# Vi/Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# Session
+Session.vim
+Sessionx.vim
+
+# Temporary
+.netrwhist
+*~
+# Auto-generated tag files
+tags
+# Persistent undo
+[._]*.un~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Emacs Org-mode
+.org-id-locations
+*_archive
+
+# flymake-mode
+*_flymake.*
+
+# eshell files
+/eshell/history
+/eshell/lastdir
+
+# elpa packages
+/elpa/
+
+# reftex files
+*.rel
+
+# AUCTeX auto folder
+/auto/
+
+# cask packages
+.cask/
+dist/
+
+# Flycheck
+flycheck_*.el
+
+# server auth directory
+/server/
+
+# projectiles files
+.projectile
+
+# directory configuration
+.dir-locals.el
+
+# network security
+/network-security.data
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Java
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+
+# Gradle
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+plugin-updates-report.html
+dependency-updates-report.html
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+.project
+.externalToolBuilders/
+*.launch
+.pydevproject
+.cproject
+.autotools
+.factorypath
+.buildpath
+.target
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# OS X
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Foundry specific (additional)
+forge-artifacts/
+forge-cache/
+*.foundry
+foundry.toml.backup
+
+# Additional sensitive files
+config/keys.json
+keys.json
+private_keys.txt
+mnemonic.txt
+seed.txt
+
+# Foundry deployment artifacts
+deployments/
+broadcasts/
+
+# Test coverage and profiling
+lcov.info
+coverage/
+.nyc_output
+
+# Foundry gas reports
+gas-reports/
+
+# Local development files
+local-*
+dev-*
+
+# Backup configurations
+*.backup
+*.bak
+config/*.old
+
+# Foundry test debugging
+debug/
+*.debug
+
+# Foundry script outputs
+script-output/
+run-latest.json
+
+# Additional environment files
+.envrc
+.direnv/
+
+# Foundry chain data (for local testing)
+chains/
+

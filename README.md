@@ -2,6 +2,7 @@
 
 [![Foundry](https://img.shields.io/badge/Built%20with-Foundry-FFDC00)](https://getfoundry.sh/)
 [![Solidity](https://img.shields.io/badge/Solidity-^0.8.31-363636)](https://soliditylang.org/)
+[![Base](https://img.shields.io/badge/Built%20on-Base-0052FF)](https://base.org/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A production-grade ERC-1155 multi-token contract built with Foundry, featuring owner-controlled minting, batch operations, and comprehensive testing. Perfect for gaming, collectibles, and DeFi applications requiring multiple token types.
@@ -85,6 +86,21 @@ MyMultiToken1155
     ├── Predefined token IDs
     ├── Owner-only minting
     └── Custom error handling
+```
+
+```mermaid
+graph TD
+    A[MyMultiToken1155] --> B[ERC1155]
+    A --> C[Ownable]
+    B --> D[Batch Operations]
+    B --> E[Safe Transfers]
+    B --> F[Metadata Handling]
+    C --> G[Owner Management]
+    C --> H[Access Control]
+    A --> I[Custom Features]
+    I --> J[Predefined Token IDs]
+    I --> K[Owner-only Minting]
+    I --> L[Custom Error Handling]
 ```
 
 ### Token ID System
